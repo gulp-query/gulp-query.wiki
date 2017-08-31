@@ -37,9 +37,6 @@ gulp webpack scss
 gulp webpack:app compress
 ...
 ```
-Your results in a clear table
-
-![alt text](console.png "Results")
 
 Easy, right?
 * Install the plugins that we use
