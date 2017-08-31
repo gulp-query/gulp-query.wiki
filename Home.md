@@ -11,4 +11,3 @@ Why?
 * Out of the box available ready tasks, watching, separate run tasks, production mode with compression, sourcemap...
 * Minimum settings
 * Install and immediately use
-* [Plugins](plugins.md)
